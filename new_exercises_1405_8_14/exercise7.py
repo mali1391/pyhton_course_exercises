@@ -72,14 +72,13 @@ class LogInSystem(SignUpSystem):
 
                                     if new_password == passwords and new_name == names:
                                         print("you logged in successful !!")
-                                        # break
 
-                            if i == 2:
-                                if new_name != names:
-                                    raise InvalidUsernameError("your user name is not found !!")
+                                    if i == 2:
+                                        if new_name != names:
+                                            raise InvalidUsernameError("your user name is not found !!")
 
-                                if new_password != passwords:
-                                    raise InvalidPasswordError("your password is not correct !!")
+                                        if new_password != passwords:
+                                            raise InvalidPasswordError("your password is not correct !!")
                             i += 1
 
                 except Exception as e:
