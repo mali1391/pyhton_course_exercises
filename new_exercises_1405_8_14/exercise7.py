@@ -19,6 +19,7 @@ class SignUpSystem:
             users.append(user_info)
 
             with open("users.json", "w") as file:
+                json.dump(users, file)
                 print("you sign up successful !!")
         
         except Exception as e:
