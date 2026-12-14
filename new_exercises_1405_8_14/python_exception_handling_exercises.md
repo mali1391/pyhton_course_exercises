@@ -383,17 +383,36 @@ David,19,21
 نمونه فایل JSON:
 
 [
-{
-"id": 1,
-"name": "John",
-"age": 25,
-"email": "john@example.com"
-},
-{
-"id": 2,
-"name": "Alice",
-"age": "invalid",
-"email": "alice@example.com"
-},
-{
-"
+    {
+        "id": 1,
+        "name": "John",
+        "age": 25,
+        "email": "john@example.com"
+    },
+    {
+        "id": 2,
+        "name": "Alice",
+        "age": "invalid",
+        "email": "alice@example.com"
+    },
+    {
+        "id": 3,
+        "name": "Bob",
+        "age": 30,
+        "email": "bob@example.com"
+    }
+]
+
+نیازمندی‌ها:
+- مدیریت خطای `FileNotFoundError`.
+- مدیریت خطای `json.JSONDecodeError`.
+- اعتبارسنجی اطلاعات هر کاربر:
+- شناسه (`id`) باید یک عدد صحیح مثبت باشد. 
+- نام (`name`) نباید خالی باشد. 
+- سن (`age`) باید یک عدد صحیح بین ۱ تا ۱۲۰ باشد.
+- ایمیل (`email`) باید شامل کاراکتر `@` باشد.
+- ایجاد استثناهای سفارشی (Custom Exceptions) برای داده‌های نامعتبر کاربر.
+- در صورت نامعتبر بودن اطلاعات یک کاربر، آن کاربر را نادیده گرفته و پردازش سایر کاربران را ادامه دهید.
+- ثبت و پیگیری رکوردهای معتبر و نامعتبر.
+- استفاده از ساختار `try-except-else-finally`.
+- در نهایت، نمایش یک گزارش کامل از روند پردازش.
