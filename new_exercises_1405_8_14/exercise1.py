@@ -1,7 +1,12 @@
-def Safe_Division():
+def safe_division():
+    '''
+    this function rakes 2 numbers and divides them. number can be float or integer.
+    then it shows result in the output.
+    it handles division errors.
+    '''
     try:
-        number1 = int(input())
-        number2 = int(input())
+        number1 = float(input())
+        number2 = float(input())
         answer = number1 / number2
         print(answer)
     
@@ -17,4 +22,4 @@ def Safe_Division():
     finally:
         print("Operation completed")
 
-result = Safe_Division()
+result = safe_division()
