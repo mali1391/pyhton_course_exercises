@@ -1,7 +1,10 @@
 import os
 
 def file_reader():
-
+    '''
+    the function loads file that you type the file address.
+    it handles file not found error and permission error.
+    '''
     try:
         file_name = input("please enter your file address: ")
         
