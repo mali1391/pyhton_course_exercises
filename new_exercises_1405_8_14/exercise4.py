@@ -1,4 +1,9 @@
 def students_grade_calculator():
+    '''
+    the function calculate student's grades.
+    it takes five grades and checks them if between 0 and 20, then it calculates average of grades.
+    it handles value error.
+    '''
     grades = []
     try:
 
