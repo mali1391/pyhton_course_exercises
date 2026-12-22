@@ -1,13 +1,13 @@
 import os
 
-def file_reader():
+def file_reader(file_name):
     """
     the function loads file that you type the file address.
-    it handles file not found error and permission error.
+    Arg:
+        file_name: it is a file that program opens and reads it.
+    is handles file not found error, permission error, and exceptions.
     """
     try:
-        file_name = input("please enter your file address: ")
-        
         os.path.exists(file_name)
         file = open(file_name)
         content = file.read()
@@ -19,7 +19,9 @@ def file_reader():
     except  PermissionError:
         print("you can't see this file")
 
-    except Exception:
-        print("you wrote the address wrong !!")
+    except Exception as e:
+        print(f"Error : {e}")
 
-file_reader()
+if __name__ == "__main__":
+    input_file = input("please enter your file address: ")
+    file_reader(input_file)
