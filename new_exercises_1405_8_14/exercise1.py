@@ -1,12 +1,14 @@
-def safe_division():
+def safe_division(number1 ,number2):
     """
-    this function rakes 2 numbers and divides them. number can be float or integer.
-    then it shows result in the output.
-    it handles division errors.
+    this function do a safe division. it divides two numbers, and it handles zero division error, value error, and exceptions.
+    Args:
+        number1(float):
+            this is first number, and it's bigger than second number. it can be float or integer.
+        number2(float):
+            this is second number. it will divide by first number. it can be float or integer too.
+    it calculates the divides numbers.
     """
     try:
-        number1 = float(input())
-        number2 = float(input())
         answer = number1 / number2
         print(answer)
 
@@ -16,11 +18,13 @@ def safe_division():
     except ValueError:
         print("you can't use this valid !!")
 
-    except Exception:
-        print("error")
+    except Exception as e:
+        print(f"Error : {e}")
 
     finally:
         print("Operation completed")
 
-
-safe_division()
+if __name__ == "__main__":
+    num1 = float(input("enter your first number: "))
+    num2 = float(input("enter your second number: "))
+    safe_division(num1, num2)
