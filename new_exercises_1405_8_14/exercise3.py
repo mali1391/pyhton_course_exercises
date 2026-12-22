@@ -1,9 +1,9 @@
 def list_index_access():
-    '''
+    """
     this function finds an item in a list with index.
     it gets an index then it shows the item.
     it handles value error, index error, and exceptions.
-    '''
+    """
     try:
         drinks_list = ["pepsi", "coca cola", "fanta", "shani", "hype"]
         my_index = int(input(f"which drink do you want? {drinks_list}if you want first index please enter 0: "))
